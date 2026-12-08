@@ -1,0 +1,4 @@
+flush,rep,mode,p,threads,maxAttempts,backoffUs,commits,failures,retries,throughput,p50_ms,p95_ms,p99_ms,check_ok
+1,1,pessimistic,1.00,16,10,1000,7064,0,0,706.4,20.638,25.128,126.374,true
+1,1,optimistic,1.00,16,10,1000,1314,246,2325,131.4,6.986,11.061,45.208,true
+1,1,atomic,1.00,16,10,1000,1336,0,0,133.6,115.204,135.276,149.787,true
