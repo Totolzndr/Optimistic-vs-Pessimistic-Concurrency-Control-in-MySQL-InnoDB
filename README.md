@@ -58,3 +58,15 @@ python3 analyze.py results.csv
 ```
 
 The analysis scripts generate summary tables and plots from the benchmark CSV files.
+
+## 6. Repository Structure
+
+- `README.md`: Project description and instructions to reproduce the experiments.
+- `Final_PPC.pdf`: Final PDF of the paper.
+- `PPC/`: Experimental code and supporting files, including:
+  - Source code and benchmark scripts.
+  - CSV files containing experimental results.
+  - Log files from benchmark executions.
+  - Figures generated from the experimental data.
+
+The CSV files contain the raw experimental measurements used to produce the figures presented in the paper. The log files provide additional information about individual benchmark runs.
